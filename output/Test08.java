@@ -32,7 +32,7 @@ class IntStack {
         if (top == data.length - 1) {
             return false;
         }
-        // TODO 更新栈顶并写入 value。
+        // 更新栈顶并写入 value。
         top++;
         this.data[top]=value;
         return true;
@@ -42,7 +42,7 @@ class IntStack {
         if (isEmpty()) {
             throw new IllegalStateException("空栈");
         }
-        // TODO 取出栈顶并更新 top。
+        // 取出栈顶并更新 top。
         int value=this.data[top];
         top--;
 
@@ -53,7 +53,7 @@ class IntStack {
         if (isEmpty()) {
             throw new IllegalStateException("空栈");
         }
-        // TODO 返回当前栈顶。
+        // 返回当前栈顶。
         int value=this.data[top];
         return value; // 临时占位
     }

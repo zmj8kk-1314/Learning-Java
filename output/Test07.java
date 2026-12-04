@@ -24,7 +24,6 @@ public class Test07 {
     }
 
     static void printCircle(CircleNode first) {
-        // TODO 空表打印“空表”。非空表打印一圈后换行。
         if(first==null){
             System.out.println("空表");
             return;}
@@ -34,8 +33,7 @@ public class Test07 {
             current=current.next;    
     }while(current!=first);
     System.out.println(" ");
-    }
-    // n >= 1 且 k >= 1，返回最后留下的人的编号。
+    }// n >= 1 且 k >= 1，返回最后留下的人的编号。
     static int survivor(int n, int k) {
         CircleNode cur = buildCircle(n);
         CircleNode prev = cur;
@@ -43,9 +41,7 @@ public class Test07 {
             prev = prev.next;
         }
 
-        int remaining = n;
-        // TODO 当 remaining > 1 时，移动 prev 和 cur，找到本轮出圈者。
-        // TODO 改链接，更新 cur 和 remaining，然后开始下一轮。
+        int remaining = n;// 当 remaining > 1 时，移动 prev 和 cur，找到本轮出圈者。改链接，更新 cur 和 remaining，然后开始下一轮。
         while(remaining>1){
             for(int i=1;i<k;i++){
                 prev=cur;
