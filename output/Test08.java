@@ -46,7 +46,7 @@ class IntStack {
         int value=this.data[top];
         top--;
 
-        return value; // 临时占位
+        return value; 
     }
 
     public int peek() {
@@ -55,6 +55,6 @@ class IntStack {
         }
         // 返回当前栈顶。
         int value=this.data[top];
-        return value; // 临时占位
+        return value; 
     }
 }
