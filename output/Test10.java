@@ -14,7 +14,7 @@ public class Test10 {
     }
 
     static boolean isValid(String text) {
-        // TODO 创建一个栈，逐个扫描字符并判断是否匹配。
+        // 创建一个栈，逐个扫描字符并判断是否匹配。
         CharStack a=new CharStack();
         for(int i=0;i<text.length();i++){
             char c=text.charAt(i);
@@ -42,7 +42,7 @@ class CharStack {
     }
 
     void push(char value) {
-        // TODO 创建结点并把它接到栈顶。
+        // 创建结点并把它接到栈顶。
         StackNode newvalue=new StackNode(value);
         newvalue.next=top;
         top=newvalue;
@@ -52,7 +52,7 @@ class CharStack {
         if (isEmpty()) {
             throw new IllegalStateException("空栈");
         }
-        // TODO 保存栈顶字符，移动 top，再返回字符。
+        //保存栈顶字符，移动 top，再返回字符。
         char a=top.value;
         top=top.next;
         return a; // 临时占位
