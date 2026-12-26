@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "test16",
+            "request": "launch",
+            "mainClass": "test16",
+            "projectName": "TEST02_34c0edcd"
+        },
+        {
+            "type": "java",
             "name": "test15",
             "request": "launch",
             "mainClass": "test15",
